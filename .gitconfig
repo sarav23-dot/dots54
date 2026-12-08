@@ -1,0 +1,6 @@
+[user]
+	name = Sara Varga
+	email = sarav23-dot@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
